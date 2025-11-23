@@ -46,6 +46,17 @@ export const ModelGallery: React.FC<Props> = ({
     );
   }
 
+  if (!models.length) {
+    return (
+      <View style={styles.stateContainer}>
+        <Text style={styles.stateText}>No models available right now.</Text>
+        <Text onPress={onRetry} style={[styles.stateText, styles.retry]}>
+          Refresh list
+        </Text>
+      </View>
+    );
+  }
+
   return (
     <FlatList
       horizontal
