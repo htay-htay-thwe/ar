@@ -1,0 +1,48 @@
+{
+  "name": "furniture-ar",
+  "version": "0.1.0",
+  "private": true,
+  "main": "expo-router/entry",
+  "scripts": {
+    "start": "expo start --dev-client",
+    "android": "expo run:android --device",
+    "ios": "expo run:ios --device",
+    "web": "expo start --web",
+    "prebuild": "expo prebuild",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "axios": "^1.6.8",
+    "expo": "~51.0.14",
+    "expo-build-properties": "~0.12.5",
+    "expo-constants": "~16.0.2",
+    "expo-file-system": "~17.0.1",
+    "expo-linear-gradient": "~13.0.2",
+    "expo-linking": "~6.3.1",
+    "expo-router": "^3.5.18",
+    "expo-splash-screen": "~0.27.5",
+    "expo-status-bar": "~1.12.1",
+    "expo-system-ui": "~3.0.7",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-native": "0.74.5",
+    "react-native-ar-viewer": "0.1.17",
+    "react-native-gesture-handler": "~2.16.2",
+    "react-native-reanimated": "~3.10.1",
+    "react-native-safe-area-context": "4.10.5",
+    "react-native-screens": "~4.8.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.24.5",
+    "babel-plugin-module-resolver": "^5.0.0",
+    "@types/react": "~18.2.48",
+    "@types/react-dom": "~18.2.21",
+    "@types/react-native": "0.73.0",
+    "eslint": "^8.57.0",
+    "eslint-config-universe": "^12.1.0",
+    "typescript": "~5.3.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

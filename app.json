@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "FurnitureAR",
+    "slug": "furniture-ar",
+    "version": "1.0.0",
+    "scheme": "furnituarer",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "sdkVersion": "51.0.0",
+    "platforms": ["ios", "android"],
+    "jsEngine": "hermes",
+    "assetBundlePatterns": ["**/*"],
+    "newArchEnabled": true,
+    "experiments": {
+      "typedRoutes": true
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "minSdkVersion": 24
+          }
+        }
+      ],
+      ["./plugins/with-ar-viewer", {}]
+    ],
+    "android": {
+      "package": "com.example.furniturear",
+      "permissions": []
+    },
+    "ios": {
+      "bundleIdentifier": "com.example.furniturear",
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "This app uses the camera to place furniture in augmented reality."
+      }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "00000000-0000-0000-0000-000000000000"
+      }
+    }
+  }
+}
